@@ -1,4 +1,4 @@
-# view
+# BotBitbucket
 
 Filerize is a large-scale data warehouse system for Spark designed to be compatible with
 Apache Hive. It can answer Hive QL queries up to 100 times faster than Hive without
